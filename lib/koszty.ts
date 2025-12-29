@@ -33,41 +33,59 @@ interface KosztyConfig {
 export const KONFIGURACJA_KOSZTOW: KosztyConfig = {
   // Podstawowe pakiety
   pakiety: {
-    basic: {
-      nazwa: 'Strona Basic',
-      bazowaCena: 1500,
-      opis: 'Idealna dla małych firm i freelancerów',
-      zawiera: {
-        podstrony: 5,
-        formularzKontaktowy: true,
-        podstawoweSEO: true
-      }
-    },
-    professional: {
-      nazwa: 'Strona Professional',
-      bazowaCena: 3000,
-      opis: 'Dla rozwijających się biznesów',
-      zawiera: {
-        podstrony: 10,
-        panelCMS: true,
-        blog: true,
-        galeria: true,
-        integracjeSocial: true
-      }
-    },
-    premium: {
-      nazwa: 'Strona Premium',
-      bazowaCena: 5000,
-      opis: 'Zaawansowane rozwiązania dla dużych firm',
-      zawiera: {
-        podstrony: 999,
-        zaawansowanyCMS: true,
-        sklepInternetowy: true,
-        systemRezerwacji: true,
-        aplikacjeWebowe: true
-      }
+  basic: {
+    nazwa: 'Strona Basic',
+    bazowaCena: 1200,
+    opis:
+      'Idealny start dla małych firm i osób rozpoczynających działalność. Prosta, nowoczesna strona, która buduje wiarygodność w sieci.',
+    zawiera: {
+      podstrony: 3,
+      responsywnyDesign: true,
+      podstawoweSEO: true,
+      formularzKontaktowy: true,
+      googleMaps: true,
+      szybkieLadowanie: true,
+      wsparcieDni: 7
     }
   },
+
+  standard: {
+    nazwa: 'Strona Standard',
+    bazowaCena: 2000,
+    opis:
+      'Kompleksowa strona firmowa dla marek, które chcą wyglądać profesjonalnie i realnie pozyskiwać klientów.',
+    zawiera: {
+      podstrony: 5,
+      indywidualnyProjekt: true,
+      profesjonalneSEO: true,
+      portfolio: true,
+      formularzeCTA: true,
+      googleAnalytics: true,
+      animacjeUI: true,
+      optymalizacjaKonwersji: true,
+      wsparcieDni: 14
+    }
+  },
+
+  premium: {
+    nazwa: 'Strona Premium',
+    bazowaCena: 4000,
+    opis:
+      'Zaawansowana strona dla firm, które chcą wyróżnić się na rynku i mieć maksymalnie dopracowaną prezentację online.',
+    zawiera: {
+      podstrony: 10,
+      unikalnyDesignPremium: true,
+      zaawansowaneSEO: true,
+      animacjeScroll: true,
+      dopasowanieUXUI: true,
+      maksymalnaWydajnosc: true,
+      formularzeLeadowe: true,
+      integracjeMarketingowe: true,
+      wsparcieDni: 30
+    }
+  }
+},
+
 
   // Dodatkowe usługi i ich ceny
   uslugiDodatkowe: {
